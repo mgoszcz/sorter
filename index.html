@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>Wizualizacja sortowania</h1>
+
+      <div class="controls">
+        <button id="generateBtn">Generuj</button>
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pauza / Wznów</button>
+        <select id="waveShape">
+          <option value="sine">Fala sinusoidalna</option>
+          <option value="square">Fala kwadratowa</option>
+          <option value="triangle">Fala trójkątna</option>
+          <option value="sawtooth">Fala piłokształtna</option>
+        </select>
+
+        <label>
+          Rozmiar tablicy
+          <input
+            id="sizeSlider"
+            type="range"
+            min="100"
+            max="1200"
+            value="500"
+          />
+          <span id="sizeValue">500</span>
+        </label>
+
+        <label>
+          Prędkość
+          <input id="speedSlider" type="range" min="1" max="200" value="40" />
+          <span id="speedValue">40</span>
+        </label>
+      </div>
+
+      <canvas id="canvas" width="1200" height="500"></canvas>
+
+      <div class="legend">
+        <div><span class="box normal"></span> zwykły element</div>
+        <div><span class="box active"></span> aktualnie analizowany</div>
+        <div><span class="box sorted"></span> element na właściwej pozycji</div>
+      </div>
+
+      <p class="note">
+        Uwaga: dźwięk w przeglądarce uruchomi się dopiero po interakcji
+        użytkownika (np. kliknięciu Start).
+      </p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
